@@ -478,6 +478,16 @@ UMPAN BALIK: Faktor 18 adalah bilangan yang habis membagi 18.</span>
 <script>
 /* V17 - Pengaman layar blank: kalau ada error JS, tampilkan spanduk merah biar ketahuan penyebabnya, jangan diam-diam blank */
 window.addEventListener("error", function(e){ try{ var b=document.getElementById("js-error-banner"); if(!b) return; b.classList.remove("hidden"); b.textContent="⚠️ Ada error: "+(e&&e.message?e.message:"tidak diketahui")+" — foto layar ini dan kirim ke Wita ya. Lalu pencet Segarkan."; }catch(err){} });
+/* V17 - tangkap JUGA error async (yang bikin blank diam-diam, tidak ketangkep spanduk di atas) */
+window.addEventListener("unhandledrejection", function(e){ try{ var b=document.getElementById("js-error-banner"); if(!b) return; b.classList.remove("hidden"); var m=(e&&e.reason&&(e.reason.message||e.reason))||"tidak diketahui"; b.textContent="⚠️ Ada error async: "+m+" — foto layar ini dan kirim ke Wita ya. Lalu pencet Segarkan."; }catch(err){} });
+/* V17 - PENYEMBUH OTOMATIS: kalau 3 detik setelah load semua halaman ke-hide padahal sudah login (layar blank), paksa tampilkan dashboard */
+setTimeout(function(){ try{
+  var semua=["page-login","page-siswa","page-kuis","page-hasil","page-guru","page-bintang","page-profil"].every(function(id){ var x=document.getElementById(id); return !x || x.classList.contains("hidden"); });
+  if(!semua) return; if(!(typeof siswaNama!=="undefined"&&siswaNama) && !(typeof guruNama!=="undefined"&&guruNama)) return;
+  var b=document.getElementById("js-error-banner"); if(b){ b.classList.remove("hidden"); b.textContent="⚠️ Halaman sempat kosong, sudah dipulihkan otomatis. Kalau masih blank, foto layar ini ya."; }
+  if(typeof guruNama!=="undefined"&&guruNama && typeof keDashboardGuru==="function") keDashboardGuru();
+  else if(typeof keDashboardSiswa==="function") keDashboardSiswa();
+}catch(err){} }, 3000);
 // V.24 - Terapkan tema warna tersimpan
 try{ var _temaSimpan=localStorage.getItem("tema_siswa"); if(_temaSimpan) document.body.setAttribute("data-tema", _temaSimpan); }catch(e){}
 // ===== V.42 - MESIN SUPABASE (pengganti Firebase; API dibuat mirip Firestore agar sisa kode tidak berubah) =====
@@ -1216,7 +1226,9 @@ function keDashboardGuru(){ sembunyikanSemua(); show("page-guru"); tampilkanMate
 var guruTabAktif="beranda";
 function tampilNavGuru(){ show("nav-guru"); document.body.classList.add("punya-nav"); }
 function setNavGuruAktif(tab){ var btns=document.querySelectorAll("#nav-guru button"); btns.forEach(function(b){ if(b.getAttribute("data-nav-guru")===tab) b.classList.add("active"); else b.classList.remove("active"); }); }
-function navGuruKe(tab){ sembunyikanSemua(); show("page-guru"); tampilGuruTab(tab); tampilNavGuru(); setNavGuruAktif(tab); window.scrollTo(0,0); }
+function navGuruKe(tab){ try{ sembunyikanSemua(); show("page-guru"); tampilGuruTab(tab); }catch(e){} /* V17: verifikasi - kalau tab tujuan masih ke-hide, paksa tampilkan biar tidak blank */
+  try{ var idTab = tab==="akses" ? "guru-tab-akses" : "guru-tab-"+tab; var x=el(idTab); if(x && x.classList.contains("hidden")) x.classList.remove("hidden"); var pg=el("page-guru"); if(pg && pg.classList.contains("hidden")) pg.classList.remove("hidden"); }catch(e2){}
+  tampilNavGuru(); setNavGuruAktif(tab); window.scrollTo(0,0); }
 function isiBerandaGuru(){
   var wadah=el("guru-beranda-ringkas"); if(!wadah) return;
   var totalSoal=0; materiCache.forEach(function(m){ totalSoal+=(m.soal||[]).length; });
@@ -1422,6 +1434,8 @@ function navKe(tab){
     else if(tab==="profil"){ try{ isiHalamanProfil(); }catch(e4){} }
   }catch(e){ /* V17: error isi konten jangan sampai bikin layar blank */ }
   show(halaman);
+  /* V17: verifikasi - kalau halaman tujuan masih ke-hide, paksa tampilkan biar tidak blank */
+  try{ var hx=el(halaman); if(hx && hx.classList.contains("hidden")) hx.classList.remove("hidden"); }catch(e5){}
   tampilNavAplikasi(); setNavAktif(tab); window.scrollTo(0,0);
 }
 function isiHalamanBintang(){
