@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://witangelindeng-maker.github.io/sistem-ajar/ikon-sistem-ajar.png">
 <meta property="og:url" content="https://witangelindeng-maker.github.io/sistem-ajar/Index.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://witangelindeng-maker.github.io/sistem-ajar/ikon-sistem-ajar.png"><title>Sistem ajar By Wita Gemini — V24</title><!-- V14 - Perbaikan Kata Kunci Esai: Mode Salah Satu (/) - 29 Nov 2026 --><!-- V.14 - Dikunci: V.12 + PEMBAHASAN INLINE EQUATION (sama seperti soal & opsi, bisa paste pecahan Word di tengah kalimat) + CEK ACAK OPSI: acak terbukti jalan, kunci ikut pindah bersama opsiHtml. --><!-- V.12 - Dikunci: V.11 + INLINE EQUATION: soal & opsi jadi 1 kalimat utuh, paste equation dari Word langsung nyambung di tengah kalimat (1/2 adalah senilai dengan 2/4), tidak lagi kotak terpisah, tidak tumpang tindih, tombol simbol jadi chip kecil. --><!-- V.11 - Dikunci: V.10 + EQUATION DI PILIHAN GANDA: tiap opsi A-D punya kotak Tempel Equation sendiri, paste MathML jenis apapun (pecahan, pangkat, akar, integral, matriks, dll) tampil cantik di siswa, diacak ikut teksnya, tampil di Preview & Worksheet. --><!-- V.10 - Dikunci: V.9 + COPY-PASTE EQUATION DARI WORD: kotak Tempel Equation di form Buat Soal (Ctrl+V dari Word -> MathML dibersihkan & tampil cantik di siswa, gambar jadi gambar soal), paste equation ke kolom Soal juga ditangkap, tombol simbol cepat 1/2 1/4 3/4 dll. Equation tampil di tes siswa, Preview, Daftar Soal, dan Worksheet. --><!-- V.9 - Dikunci: V.8 + PREVIEW SOAL GURU: di Daftar Soal, tiap nomor soal ada tombol Preview (mata) untuk melihat persis seperti yang siswa lihat saat tes (tampilan siswa + kotak guru untuk kunci/pembahasan). Bisa geser Sebelumnya/Selanjutnya. Juga ada tombol Preview di form Buat Soal untuk melihat draf yang sedang diketik sebelum disimpan. Preview tidak mengubah nilai / tidak tersimpan. --><!-- V.8 - Dikunci: V.7 + PERBAIKAN KODE ULANG LINTAS HP: V.7 menyimpan kode cuma di localStorage HP yang buat, jadi kalau guru buat di iPhone, siswa di tablet Chaca tidak ketemu kodenya dan dibilang salah. V.8 menyimpan kode juga ke Supabase (baris khusus di tabel nilai, jenis KODE_ULANG, DISEMBUNYIKAN dari Papan Nilai / Beranda / rata-rata, jadi Papan Nilai tidak berubah). Guru di iPhone, siswa di tablet bisa pakai kode yang sama. Kalau kode tidak ketemu, siswa otomatis tarik fresh dari server sekali sebelum dibilang salah. LocalStorage tetap dipakai sebagai cadangan offline / HP yang sama. --><!-- V.7 - Dikunci: V.6 + KODE ULANG TES (guru pegang kendali, per siswa beda): Aturan dasar tetap 1x per hari. Kalau siswa mau ulang, minta Kode Ulang 4 angka ke Ibu Guru. Guru buat kode dari tombol Kode Ulang di tiap baris Papan Nilai, atau lihat daftar di kartu Kode Ulang Aktif. 1 kode = 1x ulang, hari ini saja, untuk anak + tes itu saja, tidak bisa dipakai anak lain / tes lain, hangus setelah dipakai. Siswa masukkan kode di popup Sudah Tes Hari Ini. Kode disimpan di HP ini (localStorage), jadi dibuat dan dipakai di HP yang sama. Latihan tetap bebas. --><!-- V.6 - Dikunci: V.4 + PINDAH filter Daftar Materi keluar dari kartu Tambah Materi jadi kartu baru sendiri di bawahnya (kartu Filter Daftar Materi, di antara kartu Tambah Materi dan kartu Daftar Materi Tersimpan). Isi filter SAMA persis (Kelas + Mapel), ID + fungsi tidak diubah, jadi cara kerja filter tidak berubah. V.5 (Cari + Chip) dibatalkan dan TIDAK dipakai di sini. --><!-- V.4 - Dikunci: V.3 + BATAS 1x TES PER HARI PER TES (anti ngulang tes yang sama): 1 tes yang sama (Materi + Subbab yang sama) cuma bisa 1x sehari per anak. Kalau coba lagi di hari yang sama, muncul popup ramah "Yeay, sudah tes ini hari ini!" + nilai tadi + ajakan pilih tes materi lain, dan tes tidak dimulai. Latihan TETAP bebas (tidak masuk nilai/bintang/kartu). Pintu utama di mulaiKuisDenganCampuran + mulaiKuisDenganJumlah, jadi semua jalur (tab Tes, Beranda, Peta, Ulangi Kuis Lagi) kena aturan yang sama. Kotak info tes juga menampilkan pengingat "Hari ini sudah tes ini" kalau sudah pernah. --><!-- V.47 - Dikunci: V.46 + BISA DI-INSTALL: tambah file manifest.json + sw.js (seperti aplikasi keuangan dulu) + ikon 192 & 512. Tombol Install aplikasi di Chrome kini bisa dipakai, ikon buku nempel. <!-- V.46 - Dikunci: V.45 + IKON BUKU NEMPEL: ikon aplikasi resmi diganti jadi buku tersenyum (file ikon-sistem-ajar.png). Dipakai untuk Install/PWA, Tambah ke Layar Utama, tab browser, dan preview WhatsApp (og:image). <!-- V.45 - Dikunci: V.43 + (1) NAVIGASI GURU TIDAK HILANG: Buat Soal, Kembali ke Soal, Buka Materi tetap menampilkan navigasi bawah - tidak perlu logout. (2) INGAT LOGIN: login guru & siswa tersimpan di HP/browser, refresh tidak perlu login lagi. Logout menghapus simpanan. <!-- V.43 - Dikunci: V.42 + SUARA MATEMATIKA: tombol Dengarkan Soal kini membaca simbol dengan kata (x = kali, + = tambah, - = kurang, : = bagi, = = sama dengan, ... = berapa) agar tidak lagi terbaca ex / samadengan. Bahasa Inggris: x = times, = = equals. <!-- V.42 - Dikunci: V.41 + PINDAH TOTAL KE SUPABASE. Firebase DIHAPUS TOTAL dari aplikasi: SDK Firebase dicabut, config kuis-kelas4 dibuang, db + storage kini mesin Supabase (REST) dengan API mirip Firestore sehingga 20 titik kode lama tidak berubah. Tabel: materi, siswa, nilai (diperluas), kartu. File besar (800KB-10MB) kini ke Supabase Storage bucket "materi". Jembatan V.41 (sbKirimNilai) dihapus karena nilai kini LANGSUNG ke Supabase lewat mesin baru - tidak ada dobel. Kartu tetap localStorage + upsert Supabase. <!-- V.41 - Dikunci: V.40 + JEMBATAN SUPABASE: setiap nilai tes baru + kartu baru/naik juga dikirim ke Supabase (tabel nilai + kartu, proyek sistem-ajar). Firebase lama (kuis-kelas4) TETAP jalan, tidak disentuh - Supabase adalah gudang kedua + cadangan. Pengiriman fire-and-forget: kalau Supabase/internet bermasalah, tes tetap jalan normal. Status sinkron tampil di panel Nilai guru (#supabase-status). <!-- V.40 - Dikunci: V.39 + PWA (Progressive Web App): aplikasi bisa DIPASANG di HP siswa (ikon di layar utama, dibuka layar penuh kayak aplikasi beneran). Kartu "Pasang Aplikasinya" di Beranda siswa + tombol Pasang (pakai prompt browser kalau ada, kalau tidak tampil petunjuk iPhone Bagikan > Tambah ke Layar Utama / Android titik tiga > Tambahkan ke Layar Utama). Manifest + ikon aplikasi (navy+emas+rubah) dibuat otomatis di dalam file, tetap 1 file, tanpa server tambahan. <!-- V.39 - Dikunci: V.38 + KARTU PAKAI BINGKAI GAMBAR ASLI: latar kartu koleksi (depan, belakang, terkunci) + gambar unduh/bagi kini memakai bingkai filigree navy+Emas/Perak/Perunggu hasil desain (ditanam base64 di dalam file, jadi tetap 1 file & bisa diunduh offline). Teks/nilai/avatar tetap dinamis ditempel di atas bingkai. Ornamen CSS emoji dihapus supaya tidak menumpuk dengan bingkai gambar. <!-- V.38 - Dikunci: V.37 + KARTU TIDAK POLOS LAGI: DEPAN kartu koleksi yang tadinya gradient polos kini navy elegan full ornamen (bingkai ganda, sudut ❦, avatar dalam lingkaran cahaya tier, pembatas ◆, pita tier berlaurel ❧, kilau radial, bintik bintang). Belakang kartu + gambar unduh/bagi diperkaya ornamen yang sama. Kartu terkunci juga navy elegan. <!-- V.37 - Dikunci: V.36 + DESAIN KARTU ELEGAN: belakang kartu koleksi + gambar unduh/bagi jadi navy elegan + aksen Emas/Perak/Perunggu (bingkai laurel, plakat judul, avatar siswa besar bercahaya, nilai besar warna tier, pita footer hanya "Belajar sambil bermain") + hapus teks "Matematika & Bahasa Inggris" dari kartu bagi. Avatar kartu sudah ikut pilihan Profil (12 emoji) sejak V.33/V.36, jadi tiap siswa kartunya pakai avatarnya sendiri. <!-- V.36 - Dikunci: V.35 + KARTU FLIP: kartu koleksi bisa diketuk untuk membalik (depan = ringkasan tier, belakang = desain kartu full warna Emas/Perak/Perunggu + pita "Belajar sambil bermain") + tombol ⬇️ Unduh & 📤 Bagikan di belakang kartu (gambar PNG via html2canvas, iOS Share Sheet) + kartu unduh tersembunyi tanpa efek flip. <!-- V.35 - Dikunci: V.34 + KOLEKSI KARTU (80+ Perunggu, 90+ Perak, 100 Emas; 1 materi = 1 kartu, bisa naik tingkat; popup kartu baru/naik tingkat/tetap + popup penyemangat A di bawah 80; hanya mode Tes, Latihan tidak dapat kartu) + TAB Bintangku | Koleksi Kartu di halaman Bintangku + jalan pintas Koleksi di Beranda + kartu Emas berkilau. <!-- V.34 - Dikunci: V.33 + PETA PETUALANGAN (jalur pos materi, pos lulus jadi bintang, tombol Baca/Tes) + AVATAR BEREAKSI (pesan Yeay/coba lagi + lompat saat benar, di kuis & tantangan) + HUJAN BINTANG (jawab benar) + CONFETTI (nilai >=80 & lencana 7 hari). <!-- V.33 - Dikunci: V.32 + TANTANGAN HARIAN (1 soal/hari, streak, lencana Semangat 7 Hari) + AVATAR (12 pilihan, muncul di Beranda/Hasil/Kartu Bagi) + LISTENING (tombol Dengarkan Soal di kuis & tantangan, en-US untuk Bahasa Inggris, id-ID untuk lainnya). <!-- V.32 - Dikunci: V.31 + PERBAIKAN: Tombol kembali (dan semua tombol outline) tulisannya hilang saat tema warna aktif, karena aturan tema menimpa latar jadi warna tema sementara warna tulisan juga warna tema (biru di atas biru). Aturan tema untuk .btn-outline kini mengembalikan background:#fff sehingga tulisan kembali terlihat. <!-- V.31 - Dikunci: V.30 + PERBAIKAN: Daftar Materi kosong karena di tampilkanMateriGuru tertulis if(s.gambar) padahal variabel perulangan-nya m (s tidak ada -> error, daftar berhenti tergambar). Diperbaiki jadi if(m.gambar) / _th.src=m.gambar. Data tidak hilang. <!-- V.30 - Dikunci: V.29 + PERBAIKAN PENTING: tutup tag <div> Beranda guru yang tertinggal di V.29 (panel Materi/Soal/Nilai/Siswa tertelan di dalam Beranda sehingga layar blank saat pindah tab). Data tidak hilang, hanya tersembunyi. <!-- V.29 - Dikunci: V.28 + Bottom Navigation Guru 5 tombol (Beranda, Materi, Soal, Nilai, Siswa) + Beranda guru ringkasan (jumlah materi/soal/siswa/nilai + nilai terbaru) + Badge titik merah di Nilai kalau ada nilai baru belum dilihat (hilang begitu menu Nilai dibuka). Menu 4 tombol lama di halaman guru dihapus, diganti nav bawah. <!-- V.28 - Dikunci: V.27 + Perbaiki iPhone hitam blank: download materi & kartu di iPhone pakai Share Sheet (navigator.share + file, iOS 15+), bukan tab baru blob URL. Kalau Share Sheet tidak tersedia, tampil panel dengan link asli yang diketuk sendiri. Android/laptop tidak berubah. <!-- V.27 - Dikunci: V.26 + Download materi ramah iPhone (file data: dibuka di tab baru + petunjuk Simpan ke File, file Storage tetap tab baru) + Unduh Kartu ramah iPhone (buka tab baru + petunjuk Simpan ke Foto). Android/laptop tidak berubah. <!-- V.26 - Dikunci: V.25 + Bagikan Kartu ke WhatsApp lewat Share Sheet HP (gambar PNG langsung, teks ikut) + cadangan link teks WhatsApp di laptop + batal share tidak membuka WhatsApp. <!-- V.25 - Dikunci: V.24 + Beranda baru (sapaan + Lanjutkan Belajar + ringkasan + Materi Terbaru + Tes Terakhirmu + kata penyemangat, tombol Ulangi/Baca mengatur dropdown otomatis) + menu Latihan di bar bawah (6 tombol) + kartu atas 3 tombol dihapus. <!-- V.24 - Dikunci: V.23 + Bar Aplikasi bawah (Beranda/Tes/Materi/Bintangku/Profil) + Halaman Bintang & Profil + Tema Warna (Biru/Pink/Hijau/Ungu) + Kartu Hasil Bagi (WhatsApp + Unduh gambar buat IG Story). <!-- V.23 - Dikunci: V.22 + Kartu Balik (Memory Match): pakai pasangan Pasangkan (teks/gambar), semua kartu tertutup, balik 2 kartu, cocok = kunci hijau + bunyi + bintang, salah = ketutup lagi 1 detik, level 4/6/8 pasangan, tanpa timer, nilai dari salah balik (0-2 = 3 bintang = 100, 3-5 = 2 bintang = 80, 6+ = 1 bintang = 60), masuk Nilai Latihan. <!-- V.22 - Dikunci: V.21 + Anti-nyontek: acak opsi A-D tiap siswa (kunci ikut pindah) + Soal Bergambar (gambar di dalam soal, dikecilkan maks ~150KB, tampil di atas pilihan). <!-- V.21 - Dikunci: V.20 + Pembahasan hormati Enter (white-space: pre-line), label "Pembahasan:" di baris sendiri, spasi antarbaris 1.6. <!-- V.20 - Dikunci: V.19 + Pembahasan hanya tampil kalau jawaban siswa SALAH. Kalau benar, hanya tampil "Betul! Kamu hebat!" tanpa Pembahasan. <!-- V.19 - Dikunci: V.18 - kolom Umpan Balik dihapus, hanya Pembahasan saja (teks lama yang sempat salah isi otomatis pindah ke Pembahasan saat soal diedit). <!-- V.18 - Dikunci: V.17 + Perbaikan timer: semua jalur mulai tes (baru & lanjut) menjalankan timer; kolom baru Umpan Balik Salah per soal, tampil hanya kalau jawaban siswa salah, di atas Pembahasan. <!-- V17 - Dikunci: V16 + Papan Nilai Tes/Latihan dipisah (siswa+guru) + Peta Petualangan grid nomor + Ulangi Latihan
+<meta name="twitter:image" content="https://witangelindeng-maker.github.io/sistem-ajar/ikon-sistem-ajar.png"><title>Sistem ajar By Wita Gemini — V29</title><!-- V14 - Perbaikan Kata Kunci Esai: Mode Salah Satu (/) - 29 Nov 2026 --><!-- V.14 - Dikunci: V.12 + PEMBAHASAN INLINE EQUATION (sama seperti soal & opsi, bisa paste pecahan Word di tengah kalimat) + CEK ACAK OPSI: acak terbukti jalan, kunci ikut pindah bersama opsiHtml. --><!-- V.12 - Dikunci: V.11 + INLINE EQUATION: soal & opsi jadi 1 kalimat utuh, paste equation dari Word langsung nyambung di tengah kalimat (1/2 adalah senilai dengan 2/4), tidak lagi kotak terpisah, tidak tumpang tindih, tombol simbol jadi chip kecil. --><!-- V.11 - Dikunci: V.10 + EQUATION DI PILIHAN GANDA: tiap opsi A-D punya kotak Tempel Equation sendiri, paste MathML jenis apapun (pecahan, pangkat, akar, integral, matriks, dll) tampil cantik di siswa, diacak ikut teksnya, tampil di Preview & Worksheet. --><!-- V.10 - Dikunci: V.9 + COPY-PASTE EQUATION DARI WORD: kotak Tempel Equation di form Buat Soal (Ctrl+V dari Word -> MathML dibersihkan & tampil cantik di siswa, gambar jadi gambar soal), paste equation ke kolom Soal juga ditangkap, tombol simbol cepat 1/2 1/4 3/4 dll. Equation tampil di tes siswa, Preview, Daftar Soal, dan Worksheet. --><!-- V.9 - Dikunci: V.8 + PREVIEW SOAL GURU: di Daftar Soal, tiap nomor soal ada tombol Preview (mata) untuk melihat persis seperti yang siswa lihat saat tes (tampilan siswa + kotak guru untuk kunci/pembahasan). Bisa geser Sebelumnya/Selanjutnya. Juga ada tombol Preview di form Buat Soal untuk melihat draf yang sedang diketik sebelum disimpan. Preview tidak mengubah nilai / tidak tersimpan. --><!-- V.8 - Dikunci: V.7 + PERBAIKAN KODE ULANG LINTAS HP: V.7 menyimpan kode cuma di localStorage HP yang buat, jadi kalau guru buat di iPhone, siswa di tablet Chaca tidak ketemu kodenya dan dibilang salah. V.8 menyimpan kode juga ke Supabase (baris khusus di tabel nilai, jenis KODE_ULANG, DISEMBUNYIKAN dari Papan Nilai / Beranda / rata-rata, jadi Papan Nilai tidak berubah). Guru di iPhone, siswa di tablet bisa pakai kode yang sama. Kalau kode tidak ketemu, siswa otomatis tarik fresh dari server sekali sebelum dibilang salah. LocalStorage tetap dipakai sebagai cadangan offline / HP yang sama. --><!-- V.7 - Dikunci: V.6 + KODE ULANG TES (guru pegang kendali, per siswa beda): Aturan dasar tetap 1x per hari. Kalau siswa mau ulang, minta Kode Ulang 4 angka ke Ibu Guru. Guru buat kode dari tombol Kode Ulang di tiap baris Papan Nilai, atau lihat daftar di kartu Kode Ulang Aktif. 1 kode = 1x ulang, hari ini saja, untuk anak + tes itu saja, tidak bisa dipakai anak lain / tes lain, hangus setelah dipakai. Siswa masukkan kode di popup Sudah Tes Hari Ini. Kode disimpan di HP ini (localStorage), jadi dibuat dan dipakai di HP yang sama. Latihan tetap bebas. --><!-- V.6 - Dikunci: V.4 + PINDAH filter Daftar Materi keluar dari kartu Tambah Materi jadi kartu baru sendiri di bawahnya (kartu Filter Daftar Materi, di antara kartu Tambah Materi dan kartu Daftar Materi Tersimpan). Isi filter SAMA persis (Kelas + Mapel), ID + fungsi tidak diubah, jadi cara kerja filter tidak berubah. V.5 (Cari + Chip) dibatalkan dan TIDAK dipakai di sini. --><!-- V.4 - Dikunci: V.3 + BATAS 1x TES PER HARI PER TES (anti ngulang tes yang sama): 1 tes yang sama (Materi + Subbab yang sama) cuma bisa 1x sehari per anak. Kalau coba lagi di hari yang sama, muncul popup ramah "Yeay, sudah tes ini hari ini!" + nilai tadi + ajakan pilih tes materi lain, dan tes tidak dimulai. Latihan TETAP bebas (tidak masuk nilai/bintang/kartu). Pintu utama di mulaiKuisDenganCampuran + mulaiKuisDenganJumlah, jadi semua jalur (tab Tes, Beranda, Peta, Ulangi Kuis Lagi) kena aturan yang sama. Kotak info tes juga menampilkan pengingat "Hari ini sudah tes ini" kalau sudah pernah. --><!-- V.47 - Dikunci: V.46 + BISA DI-INSTALL: tambah file manifest.json + sw.js (seperti aplikasi keuangan dulu) + ikon 192 & 512. Tombol Install aplikasi di Chrome kini bisa dipakai, ikon buku nempel. <!-- V.46 - Dikunci: V.45 + IKON BUKU NEMPEL: ikon aplikasi resmi diganti jadi buku tersenyum (file ikon-sistem-ajar.png). Dipakai untuk Install/PWA, Tambah ke Layar Utama, tab browser, dan preview WhatsApp (og:image). <!-- V.45 - Dikunci: V.43 + (1) NAVIGASI GURU TIDAK HILANG: Buat Soal, Kembali ke Soal, Buka Materi tetap menampilkan navigasi bawah - tidak perlu logout. (2) INGAT LOGIN: login guru & siswa tersimpan di HP/browser, refresh tidak perlu login lagi. Logout menghapus simpanan. <!-- V.43 - Dikunci: V.42 + SUARA MATEMATIKA: tombol Dengarkan Soal kini membaca simbol dengan kata (x = kali, + = tambah, - = kurang, : = bagi, = = sama dengan, ... = berapa) agar tidak lagi terbaca ex / samadengan. Bahasa Inggris: x = times, = = equals. <!-- V.42 - Dikunci: V.41 + PINDAH TOTAL KE SUPABASE. Firebase DIHAPUS TOTAL dari aplikasi: SDK Firebase dicabut, config kuis-kelas4 dibuang, db + storage kini mesin Supabase (REST) dengan API mirip Firestore sehingga 20 titik kode lama tidak berubah. Tabel: materi, siswa, nilai (diperluas), kartu. File besar (800KB-10MB) kini ke Supabase Storage bucket "materi". Jembatan V.41 (sbKirimNilai) dihapus karena nilai kini LANGSUNG ke Supabase lewat mesin baru - tidak ada dobel. Kartu tetap localStorage + upsert Supabase. <!-- V.41 - Dikunci: V.40 + JEMBATAN SUPABASE: setiap nilai tes baru + kartu baru/naik juga dikirim ke Supabase (tabel nilai + kartu, proyek sistem-ajar). Firebase lama (kuis-kelas4) TETAP jalan, tidak disentuh - Supabase adalah gudang kedua + cadangan. Pengiriman fire-and-forget: kalau Supabase/internet bermasalah, tes tetap jalan normal. Status sinkron tampil di panel Nilai guru (#supabase-status). <!-- V.40 - Dikunci: V.39 + PWA (Progressive Web App): aplikasi bisa DIPASANG di HP siswa (ikon di layar utama, dibuka layar penuh kayak aplikasi beneran). Kartu "Pasang Aplikasinya" di Beranda siswa + tombol Pasang (pakai prompt browser kalau ada, kalau tidak tampil petunjuk iPhone Bagikan > Tambah ke Layar Utama / Android titik tiga > Tambahkan ke Layar Utama). Manifest + ikon aplikasi (navy+emas+rubah) dibuat otomatis di dalam file, tetap 1 file, tanpa server tambahan. <!-- V.39 - Dikunci: V.38 + KARTU PAKAI BINGKAI GAMBAR ASLI: latar kartu koleksi (depan, belakang, terkunci) + gambar unduh/bagi kini memakai bingkai filigree navy+Emas/Perak/Perunggu hasil desain (ditanam base64 di dalam file, jadi tetap 1 file & bisa diunduh offline). Teks/nilai/avatar tetap dinamis ditempel di atas bingkai. Ornamen CSS emoji dihapus supaya tidak menumpuk dengan bingkai gambar. <!-- V.38 - Dikunci: V.37 + KARTU TIDAK POLOS LAGI: DEPAN kartu koleksi yang tadinya gradient polos kini navy elegan full ornamen (bingkai ganda, sudut ❦, avatar dalam lingkaran cahaya tier, pembatas ◆, pita tier berlaurel ❧, kilau radial, bintik bintang). Belakang kartu + gambar unduh/bagi diperkaya ornamen yang sama. Kartu terkunci juga navy elegan. <!-- V.37 - Dikunci: V.36 + DESAIN KARTU ELEGAN: belakang kartu koleksi + gambar unduh/bagi jadi navy elegan + aksen Emas/Perak/Perunggu (bingkai laurel, plakat judul, avatar siswa besar bercahaya, nilai besar warna tier, pita footer hanya "Belajar sambil bermain") + hapus teks "Matematika & Bahasa Inggris" dari kartu bagi. Avatar kartu sudah ikut pilihan Profil (12 emoji) sejak V.33/V.36, jadi tiap siswa kartunya pakai avatarnya sendiri. <!-- V.36 - Dikunci: V.35 + KARTU FLIP: kartu koleksi bisa diketuk untuk membalik (depan = ringkasan tier, belakang = desain kartu full warna Emas/Perak/Perunggu + pita "Belajar sambil bermain") + tombol ⬇️ Unduh & 📤 Bagikan di belakang kartu (gambar PNG via html2canvas, iOS Share Sheet) + kartu unduh tersembunyi tanpa efek flip. <!-- V.35 - Dikunci: V.34 + KOLEKSI KARTU (80+ Perunggu, 90+ Perak, 100 Emas; 1 materi = 1 kartu, bisa naik tingkat; popup kartu baru/naik tingkat/tetap + popup penyemangat A di bawah 80; hanya mode Tes, Latihan tidak dapat kartu) + TAB Bintangku | Koleksi Kartu di halaman Bintangku + jalan pintas Koleksi di Beranda + kartu Emas berkilau. <!-- V.34 - Dikunci: V.33 + PETA PETUALANGAN (jalur pos materi, pos lulus jadi bintang, tombol Baca/Tes) + AVATAR BEREAKSI (pesan Yeay/coba lagi + lompat saat benar, di kuis & tantangan) + HUJAN BINTANG (jawab benar) + CONFETTI (nilai >=80 & lencana 7 hari). <!-- V.33 - Dikunci: V.32 + TANTANGAN HARIAN (1 soal/hari, streak, lencana Semangat 7 Hari) + AVATAR (12 pilihan, muncul di Beranda/Hasil/Kartu Bagi) + LISTENING (tombol Dengarkan Soal di kuis & tantangan, en-US untuk Bahasa Inggris, id-ID untuk lainnya). <!-- V.32 - Dikunci: V.31 + PERBAIKAN: Tombol kembali (dan semua tombol outline) tulisannya hilang saat tema warna aktif, karena aturan tema menimpa latar jadi warna tema sementara warna tulisan juga warna tema (biru di atas biru). Aturan tema untuk .btn-outline kini mengembalikan background:#fff sehingga tulisan kembali terlihat. <!-- V.31 - Dikunci: V.30 + PERBAIKAN: Daftar Materi kosong karena di tampilkanMateriGuru tertulis if(s.gambar) padahal variabel perulangan-nya m (s tidak ada -> error, daftar berhenti tergambar). Diperbaiki jadi if(m.gambar) / _th.src=m.gambar. Data tidak hilang. <!-- V.30 - Dikunci: V.29 + PERBAIKAN PENTING: tutup tag <div> Beranda guru yang tertinggal di V.29 (panel Materi/Soal/Nilai/Siswa tertelan di dalam Beranda sehingga layar blank saat pindah tab). Data tidak hilang, hanya tersembunyi. <!-- V.29 - Dikunci: V.28 + Bottom Navigation Guru 5 tombol (Beranda, Materi, Soal, Nilai, Siswa) + Beranda guru ringkasan (jumlah materi/soal/siswa/nilai + nilai terbaru) + Badge titik merah di Nilai kalau ada nilai baru belum dilihat (hilang begitu menu Nilai dibuka). Menu 4 tombol lama di halaman guru dihapus, diganti nav bawah. <!-- V.28 - Dikunci: V.27 + Perbaiki iPhone hitam blank: download materi & kartu di iPhone pakai Share Sheet (navigator.share + file, iOS 15+), bukan tab baru blob URL. Kalau Share Sheet tidak tersedia, tampil panel dengan link asli yang diketuk sendiri. Android/laptop tidak berubah. <!-- V.27 - Dikunci: V.26 + Download materi ramah iPhone (file data: dibuka di tab baru + petunjuk Simpan ke File, file Storage tetap tab baru) + Unduh Kartu ramah iPhone (buka tab baru + petunjuk Simpan ke Foto). Android/laptop tidak berubah. <!-- V.26 - Dikunci: V.25 + Bagikan Kartu ke WhatsApp lewat Share Sheet HP (gambar PNG langsung, teks ikut) + cadangan link teks WhatsApp di laptop + batal share tidak membuka WhatsApp. <!-- V.25 - Dikunci: V.24 + Beranda baru (sapaan + Lanjutkan Belajar + ringkasan + Materi Terbaru + Tes Terakhirmu + kata penyemangat, tombol Ulangi/Baca mengatur dropdown otomatis) + menu Latihan di bar bawah (6 tombol) + kartu atas 3 tombol dihapus. <!-- V.24 - Dikunci: V.23 + Bar Aplikasi bawah (Beranda/Tes/Materi/Bintangku/Profil) + Halaman Bintang & Profil + Tema Warna (Biru/Pink/Hijau/Ungu) + Kartu Hasil Bagi (WhatsApp + Unduh gambar buat IG Story). <!-- V.23 - Dikunci: V.22 + Kartu Balik (Memory Match): pakai pasangan Pasangkan (teks/gambar), semua kartu tertutup, balik 2 kartu, cocok = kunci hijau + bunyi + bintang, salah = ketutup lagi 1 detik, level 4/6/8 pasangan, tanpa timer, nilai dari salah balik (0-2 = 3 bintang = 100, 3-5 = 2 bintang = 80, 6+ = 1 bintang = 60), masuk Nilai Latihan. <!-- V.22 - Dikunci: V.21 + Anti-nyontek: acak opsi A-D tiap siswa (kunci ikut pindah) + Soal Bergambar (gambar di dalam soal, dikecilkan maks ~150KB, tampil di atas pilihan). <!-- V.21 - Dikunci: V.20 + Pembahasan hormati Enter (white-space: pre-line), label "Pembahasan:" di baris sendiri, spasi antarbaris 1.6. <!-- V.20 - Dikunci: V.19 + Pembahasan hanya tampil kalau jawaban siswa SALAH. Kalau benar, hanya tampil "Betul! Kamu hebat!" tanpa Pembahasan. <!-- V.19 - Dikunci: V.18 - kolom Umpan Balik dihapus, hanya Pembahasan saja (teks lama yang sempat salah isi otomatis pindah ke Pembahasan saat soal diedit). <!-- V.18 - Dikunci: V.17 + Perbaikan timer: semua jalur mulai tes (baru & lanjut) menjalankan timer; kolom baru Umpan Balik Salah per soal, tampil hanya kalau jawaban siswa salah, di atas Pembahasan. <!-- V17 - Dikunci: V16 + Papan Nilai Tes/Latihan dipisah (siswa+guru) + Peta Petualangan grid nomor + Ulangi Latihan
 <!-- V.17 - Dikunci: V.16 + Mode Tes Interaktif: timer naik (tanpa batas waktu), jawaban PG langsung dinilai + terkunci begitu diklik (benar = hijau ✓, salah = merah ✗ + kunci benar ditampilkan), esai dinilai lewat tombol Cek Jawaban, Pembahasan tampil setelah menjawab (field baru per soal), Daftar Nomor Soal (grid 1-N, warna hijau/merah/biru), skor benar live, waktu tampil di hasil, progress tersimpan termasuk jawaban terkunci. <!-- V.16 - Dikunci: V.15 + cara penilaian esai ke-2: URUTAN KATA (untuk Susun Kata / Perbaiki Kalimat) — BENAR hanya kalau urutan kata jawaban siswa sama persis dengan kunci. Soal esai kini punya field caraNilai (kunci/urutan), dipilih di form Buat Soal. Soal lama tanpa caraNilai tetap dinilai pakai Kata Kunci. -->
 
 
@@ -276,28 +276,37 @@ body.punya-nav .wrap{ padding-bottom:96px; }
 <div class="card"><h2 style="font-size:18px">🕘 Tes Terakhirmu</h2><div id="beranda-tes-terakhir"></div></div>
 </div>
 <div id="siswa-tab-test"><div class="card"><h2 style="font-size:18px">📝 Ikuti Test</h2><div id="banner-mode-tes" class="hidden" style="background:#fff7ed;border:2px solid #fdba74;border-radius:10px;padding:10px;font-weight:700;font-size:13px;margin:8px 0">🎮 Mode Latihan — nilainya DISIMPAN di Papan Nilai Latihan, bebas salah! Latihan sampai bisa ya! Tanpa kode, boleh ngulang berkali-kali.</div>
+<div id="pilih-mode-latihan" class="hidden" style="margin:10px 0">
+<div style="font-weight:800;font-size:13px;margin-bottom:6px">🎮 Mau latihan dengan cara apa?</div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
+<button type="button" class="btn" id="btn-mode-biasa" onclick="pilihModeLatihan('biasa')" style="padding:10px 6px;font-size:13px">📝<br>Latihan Biasa</button>
+<button type="button" class="btn btn-orange" id="btn-mode-kb" onclick="pilihModeLatihan('kb')" style="padding:10px 6px;font-size:13px;opacity:.55">🎴<br>Kartu Balik</button>
+<button type="button" class="btn btn-green" id="btn-mode-seret" onclick="pilihModeLatihan('seret')" style="padding:10px 6px;font-size:13px;opacity:.55">🧲<br>Drag Match</button>
+</div>
+<p class="hint" style="margin:6px 0 0">Latihan Biasa = PG + Esai + Pasangkan. Kartu Balik & Drag Match = main dari soal Pasangkan.</p>
+</div>
 <label>1. Pilih Kelas:</label><select id="siswa-test-kelas" onchange="isiMapelTestSiswa()"></select>
 <label>2. Pilih Mata Pelajaran:</label><select id="siswa-test-mapel" onchange="isiMateriTestDropdown()" disabled></select>
 <label>3. Pilih Materi Tes:</label><select id="siswa-materi-test" onchange="isiSubbabTestSiswa()" disabled></select>
 <label>4. Pilih Subbab:</label><select id="siswa-subbab-test" onchange="tampilkanInfoMateriTest()" disabled></select>
 <div id="info-materi-test" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px;margin-top:10px;font-size:13px;line-height:1.6"></div>
-<label>Jumlah Soal Pilihan Ganda:</label><input type="number" id="siswa-jumlah-pg" min="0" max="1000" value="10" placeholder="Contoh: 10"><label>Jumlah Soal Esai:</label><input type="number" id="siswa-jumlah-esai" min="0" max="1000" value="0" placeholder="Contoh: 5"><label>Jumlah Soal Pasangkan:</label><input type="number" id="siswa-jumlah-pasangkan" min="0" max="1000" value="0" placeholder="Contoh: 2"><p class="hint" id="hint-jumlah-tes">Pilih sendiri campurannya. Contoh: PG 10 + Esai 0 = Tes Pilihan Ganda saja. PG 0 + Esai 5 = Tes Esai saja. PG 10 + Esai 5 + Pasangkan 2 = Tes Kombinasi. Soal diambil acak dari bank soal materi ini — jadi bisa buat 100 soal, tiap tes keluar beda-beda.</p>
-<button type="button" class="btn" onclick="mulaiKuisDariTabTest()" style="margin-top:18px">▶ Mulai Mengerjakan Soal</button>
+<div id="area-latihan-biasa"><label>Jumlah Soal Pilihan Ganda:</label><input type="number" id="siswa-jumlah-pg" min="0" max="1000" value="10" placeholder="Contoh: 10"><label>Jumlah Soal Esai:</label><input type="number" id="siswa-jumlah-esai" min="0" max="1000" value="0" placeholder="Contoh: 5"><label>Jumlah Soal Pasangkan:</label><input type="number" id="siswa-jumlah-pasangkan" min="0" max="1000" value="0" placeholder="Contoh: 2"><p class="hint" id="hint-jumlah-tes">Pilih sendiri campurannya. Contoh: PG 10 + Esai 0 = Tes Pilihan Ganda saja. PG 0 + Esai 5 = Tes Esai saja. PG 10 + Esai 5 + Pasangkan 2 = Tes Kombinasi. Soal diambil acak dari bank soal materi ini — jadi bisa buat 100 soal, tiap tes keluar beda-beda.</p>
+<button type="button" class="btn" onclick="mulaiKuisDariTabTest()" style="margin-top:18px">▶ Mulai Mengerjakan Soal</button></div>
 <p id="siswa-error" class="error"></p><div id="box-kartu-balik" class="hidden" style="background:#fef3c7;border:2px solid #f59e0b;border-radius:12px;padding:12px;margin-top:14px">
 <h3 style="font-size:15px;margin:0 0 6px">🎴 Kartu Balik (Memory Match)</h3>
 <p class="sub" id="kbalik-info" style="text-align:left;margin:0 0 8px"></p>
-<label>Level:</label>
-<select id="kbalik-level"><option value="4">4 pasangan — Gampang</option><option value="6" selected>6 pasangan — Seru</option><option value="8">8 pasangan — Jago</option></select>
+<label>Mau Latihan Berapa Soal?</label>
+<select id="kbalik-soal"></select>
 <button type="button" class="btn btn-orange" id="kbalik-btn-main" onclick="mulaiKartuBalik()" style="margin-top:10px">▶ Main Kartu Balik</button>
-<p class="hint" style="margin:8px 0 0">Balik 2 kartu. Kalau cocok, terkunci hijau. Kalau salah, ketutup lagi — ingat-ingat posisinya! Tanpa timer. Masuk Nilai Latihan.</p>
+<p class="hint" style="margin:8px 0 0">Balik 2 kartu. Kalau cocok, terkunci hijau. Kalau salah, ketutup lagi — ingat-ingat posisinya! Latihan soal berurutan dari soal pertama. Pasangan dari tiap soal tetap persis, tidak dicampur soal lain. Tanpa timer. Masuk Nilai Latihan.</p>
 </div></div></div>
 <div id="box-seret-pasangan" class="hidden" style="background:#ecfdf5;border:2px solid #10b981;border-radius:12px;padding:12px;margin-top:14px">
 <h3 style="font-size:15px;margin:0 0 6px">🧲 Seret Pasangan (Drag Match)</h3>
 <p class="sub" id="seret-info" style="text-align:left;margin:0 0 8px"></p>
-<label>Level:</label>
-<select id="seret-level"><option value="4">4 pasangan — Gampang</option><option value="6" selected>6 pasangan — Seru</option><option value="8">8 pasangan — Jago</option></select>
+<label>Mau Latihan Berapa Soal?</label>
+<select id="seret-soal"></select>
 <button type="button" class="btn btn-green" id="seret-btn-main" onclick="mulaiSeretPasangan()" style="margin-top:10px">▶ Main Seret Pasangan</button>
-<p class="hint" style="margin:8px 0 0">Tekan kartu kiri, seret ke pasangannya di kanan. Kalau salah, kartunya mental balik. Tanpa timer. Masuk Nilai Latihan.</p>
+<p class="hint" style="margin:8px 0 0">Tekan kartu kiri, seret ke pasangannya di kanan. Kalau salah, kartunya mental balik. Latihan soal berurutan dari soal pertama. Pasangan dari tiap soal tetap persis, tidak dicampur soal lain. Tanpa timer. Masuk Nilai Latihan.</p>
 </div>
 <div id="siswa-tab-materi" class="hidden"><div class="card"><h2 style="font-size:18px">📚 Materi Pelajaran</h2><p class="sub" style="text-align:left">Download / baca materi saja, tidak perlu ikut tes.</p>
 <label>1. Pilih Kelas:</label><select id="siswa-kelas-pilih" onchange="isiMapelSiswa()"></select>
@@ -340,19 +349,24 @@ body.punya-nav .wrap{ padding-bottom:96px; }
 
 <div id="page-kartu-balik" class="hidden"><div class="card">
 <h2 style="font-size:18px">🎴 Kartu Balik</h2>
-<p class="sub" id="kbalik-judul-materi" style="text-align:left"></p>
+<p class="sub" id="kbalik-judul-materi" style="text-align:left;color:#0f172a;font-weight:800;font-size:17px;line-height:1.4"></p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700;margin-top:8px"><span>Pasangan: <b id="kbalik-pasangan">0/0</b></span><span>Salah Balik: <b id="kbalik-salah">0</b></span><span>Bintang: <b id="kbalik-bintang">⭐⭐⭐</b></span></div>
 <div id="kbalik-grid"></div>
 <div id="kbalik-menang" class="hidden" style="background:#f0fdf4;border:2px solid #16a34a;border-radius:12px;padding:12px;margin-top:14px;text-align:center">
 <div id="kbalik-menang-bintang" style="font-size:32px">⭐⭐⭐</div>
 <div id="kbalik-menang-teks" style="font-weight:800;margin:6px 0"></div>
 <p class="hint" style="margin:0">Nilai sudah masuk Papan Nilai Latihan.</p>
+
 </div>
-<div class="row" style="margin-top:14px"><button type="button" class="btn btn-gray btn-small" onclick="keluarKartuBalik()">⬅ Keluar</button><button type="button" class="btn btn-orange btn-small" onclick="mainLagiKartuBalik()">🔄 Main Lagi (Acak Baru)</button></div>
+<div style="display:flex;gap:8px;margin-top:14px">
+<button type="button" class="btn btn-gray btn-small" id="kbalik-btn-prev" onclick="kbPindahSet(-1)" style="flex:1">⬅ Sebelumnya</button>
+<button type="button" class="btn btn-small" id="kbalik-btn-next" onclick="kbKlikLanjut()" style="flex:1">Selanjutnya ➡</button>
+</div>
+
 </div></div>
 <div id="page-seret-pasangan" class="hidden"><div class="card">
 <h2 style="font-size:18px">🧲 Seret Pasangan</h2>
-<p class="sub" id="seret-judul-materi" style="text-align:left"></p>
+<p class="sub" id="seret-judul-materi" style="text-align:left;color:#0f172a;font-weight:800;font-size:17px;line-height:1.4"></p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700;margin-top:8px"><span>Pasangan: <b id="seret-pasangan">0/0</b></span><span>Salah Seret: <b id="seret-salah">0</b></span><span>Bintang: <b id="seret-bintang">⭐⭐⭐</b></span></div>
 <p class="hint" style="margin:8px 0 0">Tekan kartu di kiri, seret ke pasangannya di kanan, lalu lepas. Dilepas di tempat kosong = batal, nggak dihitung salah.</p>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px">
@@ -363,8 +377,13 @@ body.punya-nav .wrap{ padding-bottom:96px; }
 <div id="seret-menang-bintang" style="font-size:32px">⭐⭐⭐</div>
 <div id="seret-menang-teks" style="font-weight:800;margin:6px 0"></div>
 <p class="hint" style="margin:0">Nilai sudah masuk Papan Nilai Latihan.</p>
+
 </div>
-<div class="row" style="margin-top:14px"><button type="button" class="btn btn-gray btn-small" onclick="keluarSeretPasangan()">⬅ Keluar</button><button type="button" class="btn btn-orange btn-small" onclick="mainLagiSeretPasangan()">🔄 Main Lagi (Acak Baru)</button></div>
+<div style="display:flex;gap:8px;margin-top:14px">
+<button type="button" class="btn btn-gray btn-small" id="seret-btn-prev" onclick="seretPindahSet(-1)" style="flex:1">⬅ Sebelumnya</button>
+<button type="button" class="btn btn-small" id="seret-btn-next" onclick="seretKlikLanjut()" style="flex:1">Selanjutnya ➡</button>
+</div>
+
 </div></div>
 <style>@keyframes seretGoyang{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}</style>
 <div id="page-hasil" class="hidden">
@@ -1041,7 +1060,7 @@ function cekResumeSaatBuka(){
     }
   }catch(e){ console.log("resume error", e); return false; }
 }
-function sembunyikanSemua(){ ["page-login","page-siswa","page-kuis","page-kartu-balik","page-hasil","page-guru","page-materi-detail","page-buat-soal","page-bintang","page-profil"].forEach(function(id){hide(id)}); hide("bottom-nav"); hide("nav-aplikasi"); hide("nav-guru"); document.body.classList.remove("punya-nav"); hide("page-depan-nilai"); }
+function sembunyikanSemua(){ ["page-login","page-siswa","page-kuis","page-kartu-balik","page-seret-pasangan","page-hasil","page-guru","page-materi-detail","page-buat-soal","page-bintang","page-profil"].forEach(function(id){hide(id)}); hide("bottom-nav"); hide("nav-aplikasi"); hide("nav-guru"); document.body.classList.remove("punya-nav"); hide("page-depan-nilai"); }
 function pilihPeran(p){ peran=p; el("tab-siswa").className = p==="siswa" ? "active" : ""; el("tab-guru").className = p==="guru" ? "active" : ""; if(p==="siswa"){show("form-siswa"); hide("form-guru");} else {hide("form-siswa"); show("form-guru");} el("login-error").style.display="none"; }
 
 /* ===== V.33 - Tantangan Harian + Avatar + Listening ===== */
@@ -1680,7 +1699,7 @@ function tambahBintang(n){ if(!n) return ambilBintang(); var d=ambilBintang(); d
 
 /* ================= V.55 - MODE DUOLINGO: Api Main, Permata, Kelinci ================= */
 /* V.55 - LABEL VERSI: 1 tempat aja! Tiap upgrade, cukup ganti angka di sini -> badge + tab browser ikut berubah */
-var VERSI_APLIKASI="V24";
+var VERSI_APLIKASI="V29";
 /* V.56i/V.56j - SAMAKAN SISWA tanpa peduli huruf besar/kecil + spasi.
    Dulu: nama dibandingkan harus PERSIS. Kalau nilai tersimpan atas nama "Chaca"
    tapi login ketik "chaca", Beranda + Profil + Nilai bilang "Belum ada tes" padahal udah tes.
@@ -2188,6 +2207,39 @@ function batalkanKupon(jenis){
 function bintangDariNilai(nilai){ if(nilai>=100) return 3; if(nilai>=80) return 2; if(nilai>=60) return 1; return 0; }
 function levelBintang(total){ if(total>=30) return "⭐ Bintang Get Up!"; if(total>=15) return "🌟 Bintang Hebat"; if(total>=5) return "✨ Bintang Bersinar"; return "🌱 Bintang Baru"; }
 function tampilkanBintangSiswa(){ var b=el("siswa-bintang"); if(b) b.textContent="⭐ Total Bintang: "+ambilBintang().total+" • "+levelBintang(ambilBintang().total); var ap=el("siswa-api-permata"); if(ap){ var st=ambilBintang().streak||0; ap.textContent=emojiApi(st)+(st>0?" Api: "+st+" hari berturut-turut":" Api belum nyala — ikut Tes hari ini yuk!")+" • 💎 Permata: "+hitungPermata(); } }
+
+/* V26 - Pemilih mode Latihan + pindah set antar soal Pasangkan */
+var kbDaftarSoal=[], kbSoalIdx=0, seretDaftarSoal=[], seretSoalIdx=0, modeLatihanDipilih="biasa";
+function pilihModeLatihan(mode){
+  modeLatihanDipilih=mode;
+  perbaruiTampilanModeLatihan();
+}
+function perbaruiTampilanModeLatihan(){
+  var chooser=el("pilih-mode-latihan"); if(!chooser) return;
+  var areaBiasa=el("area-latihan-biasa");
+  var boxKB=el("box-kartu-balik"), boxSeret=el("box-seret-pasangan");
+  if(modeTesAktif!=="latihan"){
+    chooser.classList.add("hidden");
+    if(areaBiasa) areaBiasa.classList.remove("hidden");
+    return;
+  }
+  chooser.classList.remove("hidden");
+  ["biasa","kb","seret"].forEach(function(m){
+    var b=el("btn-mode-"+m); if(b) b.style.opacity=(m===modeLatihanDipilih?"1":"0.55");
+  });
+  if(areaBiasa) areaBiasa.classList.toggle("hidden", modeLatihanDipilih!=="biasa");
+  if(modeLatihanDipilih!=="kb" && boxKB) boxKB.classList.add("hidden");
+  if(modeLatihanDipilih!=="seret" && boxSeret) boxSeret.classList.add("hidden");
+}
+function kbPindahSet(delta){
+  if(!kbSelesai && kbKetemu>0){ if(!confirm("Pindah soal? Progress set ini tidak tersimpan.")) return; }
+  kbMuatSet(kbSoalIdx+delta);
+}
+function seretPindahSet(delta){
+  if(!seretSelesai && seretKetemu>0){ if(!confirm("Pindah soal? Progress set ini tidak tersimpan.")) return; }
+  seretMuatSet(seretSoalIdx+delta);
+}
+
 /* V23 - Kartu Balik (Memory Match): pakai pasangan Pasangkan, masuk Nilai Latihan */
 var kbDeck=[], kbTerbuka=[], kbKunci=false, kbKetemu=0, kbSalahBalik=0, kbTotalPasangan=0, kbMateriJudul="", kbMapel="", kbSubbabNama="", kbSubbabId="", kbSelesai=false, kbTimerTutup=null;
 function kbPasanganDariSubbab(mat, sbId){
@@ -2196,6 +2248,42 @@ function kbPasanganDariSubbab(mat, sbId){
   daftar.forEach(function(s){ if(jenisSoal(s)==="pasangkan"){ (s.pasangan||[]).forEach(function(pr){ var k=(pr.kiri||"")+"="+(pr.kanan||""); if(!lihat[k]){ lihat[k]=1; out.push(pr); } }); } });
   return out;
 }
+/* V25 - daftar soal Pasangkan per soal: 1 soal Pasangkan = 1 set game (tidak digabung antar soal) */
+function daftarSoalPasangkan(mat, sbId){
+  var daftar=sbId?soalDiSubbab(mat,sbId):(mat.soal||[]);
+  var out=[], no=0;
+  daftar.forEach(function(s){ if(jenisSoal(s)==="pasangkan"){ no++; out.push({no:no, jml:(s.pasangan||[]).length, pasangan:(s.pasangan||[]).slice(), judul:(s.tanya||s.judul||"").trim()}); } });
+  return out;
+}
+function soalPasangkanTerpilih(prefix){
+  var sel=el(prefix+"-soal");
+  var daftar=daftarSoalPasangkan(kbMateriTerpilih().mat, kbMateriTerpilih().sbId);
+  var idx=sel?parseInt(sel.value||0, 10):0;
+  return daftar[idx]||null;
+}
+function isiDropdownSoalPasangkan(prefix, infoEl, btnEl){
+  var sel=el(prefix+"-soal"); if(!sel) return 0;
+  var daftar=daftarSoalPasangkan(kbMateriTerpilih().mat, kbMateriTerpilih().sbId);
+  var cur=sel.value;
+  while(sel.firstChild) sel.removeChild(sel.firstChild);
+  for(var n=1;n<=daftar.length;n++){
+    var o=document.createElement("option"); o.value=String(n);
+    o.textContent=(n===1?"1 soal":""+n+" soal");
+    sel.appendChild(o);
+  }
+  if(daftar.length>1){
+    var oAll=document.createElement("option"); oAll.value="all";
+    oAll.textContent="Semua ("+daftar.length+" soal)";
+    sel.appendChild(oAll);
+  }
+  if(cur!==null && cur!==""){
+    var cocok=false;
+    for(var k=0;k<sel.options.length;k++){ if(sel.options[k].value===cur){ cocok=true; break; } }
+    if(cocok) sel.value=cur;
+    else if(daftar.length>1) sel.value="all";
+  } else if(daftar.length>1) sel.value="all";
+  return daftar.length;
+}
 function kbMateriTerpilih(){
   var id=(el("siswa-materi-test")&&el("siswa-materi-test").value)||"";
   var mat=materiCache.find(function(x){return x.id===id});
@@ -2203,26 +2291,42 @@ function kbMateriTerpilih(){
   return {mat:mat, sbId:sbId};
 }
 function perbaruiPanelKartuBalik(){
+  try{ perbaruiTampilanModeLatihan(); }catch(e){}
   try{ perbaruiPanelSeretPasangan(); }catch(e){}
   var box=el("box-kartu-balik"); if(!box) return;
   if(modeTesAktif!=="latihan"){ box.classList.add("hidden"); return; }
   var p=kbMateriTerpilih();
   if(!p.mat){ box.classList.add("hidden"); return; }
-  var pool=kbPasanganDariSubbab(p.mat, p.sbId);
   box.classList.remove("hidden");
   var info=el("kbalik-info");
   var btn=el("kbalik-btn-main");
-  if(pool.length<4){ info.textContent="Subbab ini baru punya "+pool.length+" pasangan. Kartu Balik butuh minimal 4 pasangan — minta guru tambah soal Pasangkan dulu ya!"; if(btn) btn.disabled=true; }
-  else { info.textContent="Ada "+pool.length+" pasangan di subbab ini. Pilih level, lalu main! Kartu diacak tiap main."; if(btn) btn.disabled=false; }
+  var jml=isiDropdownSoalPasangkan("kbalik", info, btn);
+  if(jml===0){ info.textContent="Subbab ini belum punya soal Pasangkan. Minta guru tambah soal Pasangkan dulu ya!"; if(btn) btn.disabled=true; }
+  else { info.textContent="Ada "+jml+" soal Pasangkan di subbab ini. Pilih mau latihan berapa soal — game memuat soal berurutan dari soal pertama, pasangan dari tiap soal tetap persis (tidak dicampur soal lain). Kartu diacak tiap main."; if(btn) btn.disabled=false; }
+
+  try{ perbaruiTampilanModeLatihan(); }catch(e){}
 }
+var kbBatasSoal=0;
 function mulaiKartuBalik(){
+  var sel=el("kbalik-soal");
+  var val=sel?sel.value:"all";
+  var daftar=daftarSoalPasangkan(kbMateriTerpilih().mat, kbMateriTerpilih().sbId);
+  kbBatasSoal=(val==="all"?daftar.length:Math.max(1, Math.min(parseInt(val||1,10), daftar.length)));
+  kbMuatSet(0, kbBatasSoal);
+}
+function kbMuatSet(idx, batas){
   var p=kbMateriTerpilih();
   if(!p.mat){ alert("Pilih materi dulu ya!"); return; }
-  var pool=kbPasanganDariSubbab(p.mat, p.sbId);
-  var level=parseInt((el("kbalik-level")||{}).value||6, 10);
-  if(pool.length<4){ alert("Pasangan di subbab ini baru "+pool.length+". Butuh minimal 4 pasangan untuk Kartu Balik."); return; }
-  if(level>pool.length){ level=pool.length; }
-  var dipilih=acakArray(pool).slice(0, level);
+  var daftarSemua=daftarSoalPasangkan(p.mat, p.sbId);
+  if(!daftarSemua.length){ alert("Subbab ini belum punya soal Pasangkan."); return; }
+  if(typeof batas!=="undefined" && batas>0) kbBatasSoal=batas;
+  if(!kbBatasSoal || kbBatasSoal>daftarSemua.length) kbBatasSoal=daftarSemua.length;
+  var daftar=daftarSemua.slice(0, kbBatasSoal);
+  if(idx<0) idx=0; if(idx>=daftar.length) idx=daftar.length-1;
+  kbDaftarSoal=daftar; kbSoalIdx=idx;
+  var soalDipilih=daftar[idx];
+  var level=soalDipilih.pasangan.length;
+  var dipilih=soalDipilih.pasangan.slice();
   kbDeck=[];
   dipilih.forEach(function(pr, i){
     kbDeck.push({pair:i, sisi:"kiri", teks:pr.kiri, gambar:pr.gambarKiri||""});
@@ -2233,11 +2337,15 @@ function mulaiKartuBalik(){
   kbMateriJudul=p.mat.judul; kbMapel=p.mat.mapel||""; kbSubbabId=p.sbId||"";
   var sb=getSubbab(p.mat, p.sbId); kbSubbabNama=sb?sb.judul:"";
   if(kbTimerTutup){ clearTimeout(kbTimerTutup); kbTimerTutup=null; }
-  el("kbalik-judul-materi").textContent=kbMateriJudul+" • "+(kbSubbabNama||"")+" • "+level+" pasangan";
+  var jdlSoal=soalDipilih.judul||""; el("kbalik-judul-materi").textContent=jdlSoal||("Soal Pasangkan "+(idx+1)+" dari "+daftar.length);
   var menang=el("kbalik-menang"); if(menang) menang.classList.add("hidden");
+  var selSoal=el("kbalik-soal"); if(selSoal) selSoal.value=idx;
+  var prev=el("kbalik-btn-prev"); if(prev) prev.disabled=(idx===0);
+  var terakhirSet=(idx===daftar.length-1);
+  var next=el("kbalik-btn-next"); if(next){ next.disabled=false; next.textContent=terakhirSet?"✅ Selesai":"Selanjutnya ➡"; next.className=terakhirSet?"btn btn-green btn-small":"btn btn-small"; }
   kbPerbaruiHUD();
   kbGambarGrid();
-  sembunyikanSemua(); show("page-kartu-balik"); show("bottom-nav");
+  sembunyikanSemua(); show("page-kartu-balik"); hide("bottom-nav");
   window.scrollTo(0,0);
 }
 function kbPerbaruiHUD(){
@@ -2330,13 +2438,17 @@ async function kbSimpanNilai(bintang, nilai){
     alert("Gagal simpan online: "+e.message);
   }
 }
-function keluarKartuBalik(){
-  if(!kbSelesai && kbKetemu>0){ if(!confirm("Keluar? Progress game ini tidak tersimpan.")) return; }
+function kbKlikLanjut(){
+  if(kbSoalIdx>=kbDaftarSoal.length-1){ kbSelesaiAkhir(); }
+  else { kbPindahSet(1); }
+}
+function kbSelesaiAkhir(){
+  if(!kbSelesai && kbKetemu>0){ if(!confirm("Set ini belum selesai. Tetap selesai dan lihat nilai?")) return; }
   if(kbTimerTutup){ clearTimeout(kbTimerTutup); kbTimerTutup=null; }
   kbSelesai=true;
-  navKe("latihan");
+  navKe("beranda");
+  try{ pilihPapanNilaiSiswa('latihan'); }catch(e){}
 }
-function mainLagiKartuBalik(){ mulaiKartuBalik(); }
 
 
 /* V24 - Seret Pasangan (Drag Match): drag pakai pointer events (mouse PC + sentuhan tablet), masuk Nilai Latihan */
@@ -2348,30 +2460,47 @@ function perbaruiPanelSeretPasangan(){
   if(modeTesAktif!=="latihan"){ box.classList.add("hidden"); return; }
   var p=kbMateriTerpilih();
   if(!p.mat){ box.classList.add("hidden"); return; }
-  var pool=kbPasanganDariSubbab(p.mat, p.sbId);
   box.classList.remove("hidden");
   var info=el("seret-info");
   var btn=el("seret-btn-main");
-  if(pool.length<4){ info.textContent="Subbab ini baru punya "+pool.length+" pasangan. Seret Pasangan butuh minimal 4 pasangan — minta guru tambah soal Pasangkan dulu ya!"; if(btn) btn.disabled=true; }
-  else { info.textContent="Ada "+pool.length+" pasangan di subbab ini. Pilih level, lalu main! Kartu diacak tiap main."; if(btn) btn.disabled=false; }
+  var jml=isiDropdownSoalPasangkan("seret", info, btn);
+  if(jml===0){ info.textContent="Subbab ini belum punya soal Pasangkan. Minta guru tambah soal Pasangkan dulu ya!"; if(btn) btn.disabled=true; }
+  else { info.textContent="Ada "+jml+" soal Pasangkan di subbab ini. Pilih mau latihan berapa soal — game memuat soal berurutan dari soal pertama, pasangan dari tiap soal tetap persis (tidak dicampur soal lain). Kartu diacak tiap main."; if(btn) btn.disabled=false; }
 }
+var seretBatasSoal=0;
 function mulaiSeretPasangan(){
+  var sel=el("seret-soal");
+  var val=sel?sel.value:"all";
+  var daftar=daftarSoalPasangkan(kbMateriTerpilih().mat, kbMateriTerpilih().sbId);
+  seretBatasSoal=(val==="all"?daftar.length:Math.max(1, Math.min(parseInt(val||1,10), daftar.length)));
+  seretMuatSet(0, seretBatasSoal);
+}
+function seretMuatSet(idx, batas){
   var p=kbMateriTerpilih();
   if(!p.mat){ alert("Pilih materi dulu ya!"); return; }
-  var pool=kbPasanganDariSubbab(p.mat, p.sbId);
-  var level=parseInt((el("seret-level")||{}).value||6, 10);
-  if(pool.length<4){ alert("Pasangan di subbab ini baru "+pool.length+". Butuh minimal 4 pasangan untuk Seret Pasangan."); return; }
-  if(level>pool.length){ level=pool.length; }
-  var dipilih=acakArray(pool).slice(0, level);
+  var daftarSemua=daftarSoalPasangkan(p.mat, p.sbId);
+  if(!daftarSemua.length){ alert("Subbab ini belum punya soal Pasangkan."); return; }
+  if(typeof batas!=="undefined" && batas>0) seretBatasSoal=batas;
+  if(!seretBatasSoal || seretBatasSoal>daftarSemua.length) seretBatasSoal=daftarSemua.length;
+  var daftar=daftarSemua.slice(0, seretBatasSoal);
+  if(idx<0) idx=0; if(idx>=daftar.length) idx=daftar.length-1;
+  seretDaftarSoal=daftar; seretSoalIdx=idx;
+  var soalDipilih=daftar[idx];
+  var level=soalDipilih.pasangan.length;
+  var dipilih=soalDipilih.pasangan.slice();
   seretData=dipilih.map(function(pr, i){ return {pair:i, kiri:pr.kiri, kanan:pr.kanan, gambarKiri:pr.gambarKiri||"", gambarKanan:pr.gambarKanan||""}; });
   seretKetemu=0; seretSalah=0; seretTotal=level; seretSelesai=false; seretDrag=null;
   seretMateriJudul=p.mat.judul; seretMapel=p.mat.mapel||""; seretSubbabId=p.sbId||"";
   var sb=getSubbab(p.mat, p.sbId); seretSubbabNama=sb?sb.judul:"";
-  el("seret-judul-materi").textContent=seretMateriJudul+" • "+(seretSubbabNama||"")+" • "+level+" pasangan";
+  var jdlSoalSeret=soalDipilih.judul||""; el("seret-judul-materi").textContent=jdlSoalSeret||("Soal Pasangkan "+(idx+1)+" dari "+daftar.length);
   var menang=el("seret-menang"); if(menang) menang.classList.add("hidden");
+  var selSoal=el("seret-soal"); if(selSoal) selSoal.value=idx;
+  var prev=el("seret-btn-prev"); if(prev) prev.disabled=(idx===0);
+  var terakhirSetSeret=(idx===daftar.length-1);
+  var next=el("seret-btn-next"); if(next){ next.disabled=false; next.textContent=terakhirSetSeret?"✅ Selesai":"Selanjutnya ➡"; next.className=terakhirSetSeret?"btn btn-green btn-small":"btn btn-small"; }
   seretPerbaruiHUD();
   seretGambarArena();
-  sembunyikanSemua(); show("page-seret-pasangan"); show("bottom-nav");
+  sembunyikanSemua(); show("page-seret-pasangan"); hide("bottom-nav");
   window.scrollTo(0,0);
 }
 function seretPerbaruiHUD(){
@@ -2494,12 +2623,16 @@ async function seretSimpanNilai(bintang, nilai){
     alert("Gagal simpan online: "+e.message);
   }
 }
-function keluarSeretPasangan(){
-  if(!seretSelesai && seretKetemu>0){ if(!confirm("Keluar? Progress game ini tidak tersimpan.")) return; }
-  seretSelesai=true;
-  navKe("latihan");
+function seretKlikLanjut(){
+  if(seretSoalIdx>=seretDaftarSoal.length-1){ seretSelesaiAkhir(); }
+  else { seretPindahSet(1); }
 }
-function mainLagiSeretPasangan(){ mulaiSeretPasangan(); }
+function seretSelesaiAkhir(){
+  if(!seretSelesai && seretKetemu>0){ if(!confirm("Set ini belum selesai. Tetap selesai dan lihat nilai?")) return; }
+  seretSelesai=true;
+  navKe("beranda");
+  try{ pilihPapanNilaiSiswa('latihan'); }catch(e){}
+}
 
 async function selesai(dipaksaKarenaPelanggaran){
   sedangSelesai=true; hentikanTimerTes(); nonaktifkanAntiCheat(); hapusProgress(); keluarModeTes();
